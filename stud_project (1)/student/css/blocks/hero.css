@@ -1,0 +1,72 @@
+.hero {
+    display: flex;
+}
+
+.hero__description {
+    display: grid;
+    grid-template-colums: 110px 1fr;
+    grid-template-rows: repeat(2,auto);
+    gap: 32px;
+    margin-top: 120px;
+    margin-bottom: 60px;
+}
+
+.hero__heading {
+    width: 540px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 60px;
+    line-height: 70px;
+    text-transform: uppercase;
+    grid-column: 1/3;
+}
+
+.hero__percent {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-weight: 400;
+    font-style: Regular;
+    color: #3C52E6;
+    grid-column: 1/2;
+}
+
+.hero__percent-line {
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.hero__percent-number {
+    font-size: 44px;
+    line-height: 40px;
+    letter-spacing: -0.01em;
+    text-align: center;
+}
+
+.hero__percent-text {
+    font-size: 16px;
+    line-height: 18px;
+    text-align: center;
+}
+
+.hero__list {
+    display: grid;
+    grid-template-rows: repeat(5,auto);
+    gap: 4px;
+    grid-column: 2/3;
+    margin-left: -39px;
+}
+
+.hero__item {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 18px;
+}
+
